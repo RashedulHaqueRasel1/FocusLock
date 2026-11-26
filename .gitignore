@@ -39,3 +39,12 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# native build output of the local module
+/modules/**/android/build/
+/modules/**/android/.cxx/
+
+# built apps, except the one offered for download
+*.apk
+!/release/FocusLock.apk
+config.bat

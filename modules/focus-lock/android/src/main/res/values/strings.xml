@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="focus_accessibility_description">Detects which app or website is open during a focus session and closes the ones you chose to lock. Nothing leaves your phone.</string>
+</resources>
